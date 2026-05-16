@@ -35,6 +35,6 @@ export default defineConfig({
   server: {
     host: true,
     // allow the localtunnel / loca.lt host used for temporary sharing
-    allowedHosts: ['bloodlinktemp123.loca.lt', 'localhost', '127.0.0.1']
+    allowedHosts: ['bloodlinktemp123.loca.lt', 'localhost', '127.0.0.1', 'bloodlink-6au1.onrender.com']
   }
 });
