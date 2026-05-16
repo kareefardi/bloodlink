@@ -1,0 +1,4 @@
+- Build a starter React + Vite + Tailwind app for a blood donation website that also works as a PWA.
+- Include clean hero, feature cards, and donation action sections.
+- Ensure the project has package scripts and README instructions.
+- Use the current workspace root as the project folder.
